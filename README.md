@@ -1,3 +1,5 @@
+<img src="brand/wordmark.png" alt="Readback for Jira" width="420">
+
 # Readback skill for coding agents
 
 A skill file that teaches a coding agent (Claude Code, Cursor, Copilot or any MCP client) to use
